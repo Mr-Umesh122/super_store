@@ -6,7 +6,7 @@ Data Cleaning & Processing
 Cleaned inconsistent date formats (UK/US) using Power Query
 
 Created new columns:
-Order Month  
+Order Month
 Order Year
 Profit Margin
 Delivery Time (flagged negative values)
